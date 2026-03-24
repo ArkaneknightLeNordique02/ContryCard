@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ContryCard</string>
+    <string name="congo_desc">Congo, Franc CFA (XAF), Brazzaville, CG</string>
+    <string name="france_desc">France, Euro (EUR), Paris, FR</string>
+    <string name="belgium_desc">Belgique, Euro (EUR), Bruxelles, BE</string>
+    <string name="senegal_desc">Sénégal, Franc CFA (XOF), Dakar, SN</string>
+    <string name="canada_desc">Canada, Dollar canadien (CAD), Ottawa, CA</string>
+    <string name="maroc_desc">Maroc, Dirham marocain (MAD), Rabat, MA</string>
+    <string name="japon_desc">Japon, Yen (JPY), Tokyo, JP</string>
+</resources>
